@@ -1,0 +1,8 @@
+element select (HTML element)
+universal selector (*)
+Id (#)
+class (.)
+group (,)
+docendent select(space)
+child selector(>)
+sibling selector(~)

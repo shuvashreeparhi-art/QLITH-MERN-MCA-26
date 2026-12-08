@@ -1,0 +1,95 @@
+ /* h1{
+    border: 1px solid red;
+}
+#heading-Id{
+    background-color: aqua;
+}
+ .this-class-heading{
+   background-color: aquamarine;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+P.button, span, ul, li, #heading-Id{
+    border: 5px solid pink;
+} */
+
+.container{
+    border: 1px solid lightcoral;
+} 
+/* .container p{
+    background-color: aqua;
+}
+.container > p{
+    border: 5px solid blue;
+} */
+
+/* .container > div > div p ~ button{
+    border: 1px solid blue;
+} */
+
+/* .container > div > div p + button{
+    background-color: lightpink;
+} */
+#pesudo-container button{
+    border: 1px red;
+    background-color: red;
+}
+#pesudo-container button:hover{
+    background-color: green;
+}
+
+#pesudo-container > p:hover {
+    background-color: green;
+}
+#pesudo-container > a{
+    border: 5px solid red;
+}
+#pesudo-container > a:active{
+    background: green;
+}
+/* #pesudo-container ul li:first-child{
+    background-color: aqua;
+}
+#pesudo-container ul li:last-child{
+    background-color: aqua;
+}
+#pesudo-container ul li:nth-child(4){
+    background-color: aqua;
+} */
+
+ #pesudo-container ul li:nth-child(even){
+    background-color: aqua;
+ 
+ }
+  #pesudo-container ul li:nth-child(odd){
+    background-color: lightpink;
+ 
+ }
+ #pseudo-ele-container p::first-line {
+    background-color: red;
+ }
+ #pseudo-ele-container p::first-letter {
+    background-color: green;
+    font-size: large;
+ }
+ #pseudo-ele-container h1{
+    border: 1px solid red;
+ }
+ #pseudo-ele-container h1::before{
+    content:" This is from before";
+ }
+  #pseudo-ele-container h1::after{
+    content:" This is from after";
+ }
+ #pseudo-ele-container input{
+    border: 1px soild red;
+ }
+ #pseudo-ele-container input::placeholder{
+   background-color: aqua;
+ }
+    
