@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    color: black;
+}
+
+.container {
+    border: 2px solid black;
+    border-radius: 20px;
+}
+
+.gradient-cercle {
+    height: 50vh;
+    background: linear-gradient(to bottom, blue, cyan, lime);
+}
+
+.gradient-circle {
+    height: 50vh;
+    background: radial-gradient(circle, pink, orange, red, purple);
+}
+
+.gradient-col{
+    height: 50vh;
+    background: linear-gradient(147deg, lime, cyan, blue) ;
+}
+
+.gradient-conic {
+    height: 50vh;
+    background: conic-gradient(red, orange, yellow, green, blue, purple, red);
+}
+
+h2 {
+    padding-top: 100px;
+    color: pink;
+}
